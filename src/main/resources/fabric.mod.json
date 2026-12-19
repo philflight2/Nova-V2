@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "nova",
+  "version": "${version}",
+  "name": "Nova Client",
+  "description": "ClickGUI, Storage ESP, Spawner Finder, Respawn Anchor ESP, Freecam.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.nova.NovaClient"] },
+  "mixins": ["nova.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~${mc}", "java": ">=25", "fabric-api": "*" }
+}
